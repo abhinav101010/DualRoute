@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DualRoute</string>
+    <string name="vpn_notification_title">DualRoute</string>
+    <string name="vpn_notification_active">VPN active - routing by rules</string>
+    <string name="vpn_notification_stopped">VPN stopped</string>
+    <string name="start_routing">Start routing</string>
+    <string name="stop_routing">Stop routing</string>
+</resources>
